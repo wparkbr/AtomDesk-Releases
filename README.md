@@ -1,30 +1,21 @@
 # AtomDesk · Windows x64
 
-**[AtomDesk 0.9.2 ZIP 다운로드 · Download · Baixar](https://github.com/wparkbr/AtomDesk-Releases/raw/refs/heads/main/AtomDesk-Windows-x64-0.9.2.zip)**
+## 0.9.2 배포 및 업데이트 일시 중단
 
-## 기존 공유 드라이브 자동 인식
+2026-12-19 · Microsoft Defender가 0.9.2 배포 파일 안의 `AtomDesk.exe`를 `Trojan:Win32/Ulthar.A!ml`로 탐지했습니다. 원인을 확인할 때까지 0.9.2 다운로드와 자동 업데이트를 중단합니다.
 
-ZIP을 풀어 **AtomDesk.exe**를 실행하거나 기존 앱에서 업데이트하세요. 0.9.2를 처음 열면 현재 Windows 사용자에게 저장된 공유 드라이브 중 같은 개인망에서 확인한 항목을 원래 문자 그대로 **로그인 시 자동 연결**에 등록합니다. 폴더를 하나씩 체크할 필요가 없습니다. Windows는 로그인 20초 뒤에 재연결 도구를 실행합니다.
+- 이미 받은 0.9.2는 실행하지 마세요. 차단된 파일을 허용하거나 복원하지 마세요.
+- 이미 실행했다면 Windows 보안에서 보안 인텔리전스를 업데이트하고 전체 검사를 실행하세요.
+- 업데이트 확인이 일시적으로 실패할 수 있습니다. 이전 버전의 안전성도 이번 안내로 보증하지 않습니다.
 
-- **0.8.1 이상**은 앱을 실행하면 새 버전을 자동으로 확인합니다. **업데이트하고 다시 열기**를 누르세요. 상단 버전 버튼으로 다시 확인할 수 있습니다.
-- **0.8.0 이하**는 위 ZIP을 직접 내려받으세요.
-- 이미 등록된 드라이브와 임시 연결은 그대로 둡니다. 확인이 보류된 항목은 다음에 앱을 열면 다시 확인합니다.
-- 이전 버전은 개별 해제 기록을 남기지 않아 과거에 끈 드라이브도 포함될 수 있습니다. 제외하려면 **공유 폴더 및 프린터 연결**에서 해당 폴더를 선택하고 **로그인 시 자동 연결**을 끈 뒤 적용하세요. 다음 실행 때 다시 등록되지 않습니다.
+[Windows 보안 보호 기록 안내](https://support.microsoft.com/windows/security/windows-security/protection-history-in-the-windows-security-app)
 
-자동 연결은 현재 사용자의 Windows 작업 스케줄러에 등록됩니다. 도구와 설정은 사용자 폴더 안의 AtomDesk 폴더에 저장됩니다. 지정한 개인망과 어댑터에서만 선택한 드라이브를 확인합니다. 공유 PC가 켜져 있고 접근 권한이 있어야 합니다. 아톰데스크는 암호를 저장하지 않습니다.
+## Version 0.9.2 downloads and updates paused
 
-## English
+Microsoft Defender flagged `AtomDesk.exe` in version 0.9.2 as `Trojan:Win32/Ulthar.A!ml`. The cause is under review. Do not run this version, allow the detection or restore a blocked copy. If you already ran it, update security intelligence and run a full scan in Windows Security. Update checks may temporarily fail. This notice does not establish the safety of earlier versions.
 
-Extract the ZIP and run **AtomDesk.exe**. From version 0.8.1, open the app and select **Update and reopen** when prompted. For older versions, download the ZIP above. On first launch, 0.9.2 automatically enables **Reconnect at sign-in** for saved SMB drives verified on your local private network. Older versions did not record individual opt-outs. Clear the option and apply to exclude a folder. A per-user Windows task runs a small helper 20 seconds after sign-in and exits after checking the selected drives.
+## Downloads da versão 0.9.2 e atualizações suspensos
 
-## Português
+O Microsoft Defender detectou `Trojan:Win32/Ulthar.A!ml` em `AtomDesk.exe` da versão 0.9.2. A causa está em análise. Não execute essa versão, não permita a ameaça e não restaure o arquivo bloqueado. Se já executou o programa, atualize a inteligência de segurança e faça uma verificação completa na Segurança do Windows. A busca por atualizações pode falhar temporariamente. Este aviso não garante a segurança das versões anteriores.
 
-Extraia o ZIP e abra **AtomDesk.exe**. A partir da versão 0.8.1, abra o aplicativo e clique em **Atualizar e reabrir** quando solicitado. Para versões anteriores, baixe o ZIP acima. Ao abrir a versão 0.9.2 pela primeira vez, o aplicativo ativa **Reconectar ao entrar** para as unidades SMB salvas e verificadas na rede privada local. As versões anteriores não registravam a desativação individual. Desmarque a opção e aplique para excluir uma pasta. Uma tarefa do Windows executa um auxiliar 20 segundos após o login. Ele verifica as unidades selecionadas e fecha.
-
-Windows x64 · .NET Framework 4.8 · Microsoft Edge WebView2 Runtime
-
-실행 파일에는 Windows 코드 서명이 없습니다. 앱은 업데이트 정보의 서명과 ZIP 및 실행 파일의 해시를 검증합니다.
-
-ZIP SHA-256 `C3B5E958F0BC8DDEBB48CE305DC32CACCA5357522BEF3FB83A0DB978F06A0ACE`
-
-Made by Atom Solutions
+Atom Solutions
